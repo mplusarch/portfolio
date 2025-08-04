@@ -46,7 +46,7 @@ export const projects = [
     type: "Government",
     description:
       "Construction of office building, showcasing institutional architecture with estimated facilities.",
-    image: "/images/img223.jpg",
+    image: "/portfolio/images/img223.jpg",
   },
   {
     id: "auditorium-ghaziabad",
@@ -54,14 +54,14 @@ export const projects = [
     type: "Government",
     description:
       "Elegantly designed auditorium for national/international events with control & projector rooms.", 
-    image: "/images/img392.jpg",
+    image: "/portfolio/images/img392.jpg",
   },
   {
     id: "commercial-ramteram",
     title: "Commercial Complex & Parking, Ramteram Road",
     type: "Government",
     description: "Design & construction of commercial complex with parking.", 
-    image: "/images/img430.jpg",
+    image: "/portfolio/images/img430.jpg",
   },
   {
     id: "uttarakhand-bhawan",
@@ -69,7 +69,7 @@ export const projects = [
     type: "Government",
     description:
       "Design for Uttarakhand Bhawan with site area, green integration, and estimate details.", 
-    image: "/images/img462.jpg",
+    image: "/portfolio/images/img462.jpg",
   },
   
   // ...more projects from PDF
