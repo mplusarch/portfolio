@@ -7,6 +7,7 @@ import Projects from "./components/Projects";
 import Team from "./components/Team";
 import ContactForm from "./components/ContactForm";
 import Footer from "./components/Footer";
+import AboutUs from "./components/About";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <NavBar />
       <main className="pt-20">
         <CarouselHero />
+        <AboutUs />
         <Services />
         <Projects />
         <Team />

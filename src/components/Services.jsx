@@ -17,7 +17,7 @@ export default function Services() {
               <p className="text-sm text-gray-600">
                 {/** Brief placeholder; could be expanded per service */}
                 Expert delivery in {s.toLowerCase()} ensuring quality and
-                sustainability. :contentReference[oaicite:12]
+                sustainability.
               </p>
             </div>
           ))}

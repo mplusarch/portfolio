@@ -9,7 +9,7 @@ export default function Footer() {
           <h4 className="font-bold mb-2">M PLUS ARCH</h4>
           <p className="text-sm">
             Full-service architecture, master planning, project management
-            consultancy. Based in New Delhi and Ghaziabad. :contentReference[oaicite:13]
+            consultancy. Based in New Delhi and Ghaziabad
           </p>
         </div>
         <div>
@@ -17,14 +17,14 @@ export default function Footer() {
           <p className="text-sm">
             S-06, Second Floor, Ashirvad Complex, Sector-53, Noida<br />
             Mobile: +91-8076984964, +91-9999102478<br />
-            Email: ar_manojverma@yahoo.co.in :contentReference[oaicite:14]
+            Email: ar_manojverma@yahoo.co.in
           </p>
         </div>
         <div>
           <h4 className="font-bold mb-2">Policy & Vision</h4>
           <p className="text-sm">
             Emphasis on green architecture, environmental responsibility, and
-            client delight through quality systems per ISO 9001:2008. :contentReference[oaicite:15]
+            client delight through quality systems per ISO 9001:2008.
           </p>
         </div>
       </div>
